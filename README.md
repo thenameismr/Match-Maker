@@ -15,10 +15,12 @@ Animated Interactions: Card flipping, successful matches and card removal are an
 
 Save and Load: A JSON-based system saves the current game state and allows the player to resume a saved game.
 
-Development
+---Development---
 
 Role: Individual Developer
+
 Engine: Unity
+
 Programming Language: C#
 
 The project was developed independently, covering gameplay programming, UI interactions, animation, scoring and game-state management.
